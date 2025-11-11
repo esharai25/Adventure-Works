@@ -1,64 +1,79 @@
-Project: HR Analytics Dashboard (Power BI)
+Project Title: Adventure Works Power BI Dashboard
 
 Overview:
-The HR Analytics Dashboard was designed to provide a comprehensive view of an organization’s workforce data. The main goal was to help HR teams monitor key employee metrics, identify workforce trends, and make data-driven decisions to improve retention and performance.
+The Adventure Works Power BI Dashboard was developed to analyze the company’s business performance using the Adventure Works dataset — a sample database representing a manufacturing and sales company. The project aimed to provide a comprehensive view of sales, regional, and product performance through three interactive dashboards, helping decision-makers identify trends, optimize strategy, and monitor key KPIs.
 
 Project Objectives:
 
-To visualize critical HR metrics such as employee headcount, attrition rate, new hires, and departmental distribution.
+To visualize and analyze company-wide sales trends, regional performance, and product profitability.
 
-To identify trends and patterns that influence workforce stability and employee satisfaction.
+To design three interactive dashboards offering clear insights into different business areas.
 
-To provide management with an interactive, user-friendly dashboard for better decision-making.
+To apply data cleaning, transformation, and DAX measures for accurate, dynamic reporting.
 
-Process and Implementation:
+To enhance business understanding through visual storytelling and intuitive design.
 
-Data Collection & Preparation:
+Data Preparation & Modeling:
 
-Imported HR datasets containing details like employee ID, department, age, gender, joining date, and exit date.
+Imported the Adventure Works dataset (CSV/SQL format) into Power BI.
 
-Cleaned and transformed data using Power Query (handled missing values, formatted columns, and standardized data types).
+Performed data cleaning and transformation using Power Query — removed null values, standardized date formats, and merged tables for consistency.
 
-Data Modeling:
+Established relationships between fact and dimension tables (Sales, Product, Customer, Geography, and Date).
 
-Built relationships between tables (e.g., employee, department, and attrition data).
+Created calculated columns and DAX measures for KPIs like:
 
-Created calculated columns and measures in DAX to compute metrics like:
+Total Sales = SUM(Sales[SalesAmount])
 
-Attrition Rate = (Employees Left / Total Employees) × 100
+Profit Margin = (Total Profit / Total Sales) × 100
 
-Active Employees
-
-Average Tenure and Hiring Trend
+Year-over-Year Growth = ([Current Year Sales] – [Previous Year Sales]) / [Previous Year Sales]
 
 Dashboard Design:
+1. Sales Dashboard 📊
 
-Designed interactive visuals to present key HR insights:
+Showed overall revenue trends, sales by date, and top-selling categories.
 
-Attrition Analysis: Tracked monthly and departmental attrition rates.
+Used line charts, bar charts, and KPI cards to display metrics like Total Sales, Total Orders, and Profit.
 
-Headcount Overview: Displayed total employees by department, gender, and age group.
+Added slicers for time, region, and category-based filtering.
 
-Hiring Trends: Visualized new hires over time to assess recruitment performance.
+2. Regional Dashboard 🗺️
 
-Department Insights: Compared performance and retention across teams.
+Displayed sales distribution across countries and regions using map visuals.
 
-Implemented slicers and filters for dynamic analysis by department, region, and gender.
+Highlighted top-performing regions and sales contribution by geography.
+
+Used heat maps and column charts for regional comparisons.
+
+3. Product Dashboard 📦
+
+Focused on product performance, profitability, and sales volume.
+
+Included matrix tables and donut charts for top 10 products and product category contribution.
+
+Helped identify products driving the most revenue and those with improvement potential.
 
 Insights & Outcomes:
 
-Identified departments with high attrition and low retention rates.
+Identified top 5 revenue-generating regions and products contributing the most to total profit.
 
-Helped visualize gender diversity and experience distribution across departments.
+Revealed seasonal sales patterns, helping forecast future trends.
 
-Provided actionable insights for HR to optimize recruitment and retention strategies.
+Showed declining product categories, enabling strategy adjustments.
+
+Improved understanding of geographical performance and customer purchasing behavior.
 
 Tools & Technologies Used:
 
-Power BI – for visualization and dashboard creation
+Power BI – Dashboard creation and visualization
 
-Power Query – for data transformation
+Power Query – Data cleaning and transformation
 
-DAX – for calculated measures and KPIs
+DAX (Data Analysis Expressions) – KPI calculation and modeling
 
-Excel / CSV – for dataset handling and preprocessing
+Excel / SQL – Dataset preparation and import
+
+Project Outcome:
+
+The dashboard provided a single source of truth for analyzing business performance. By integrating sales, product, and regional insights into one interactive platform, it enabled faster decision-making and highlighted growth opportunities for the business.
