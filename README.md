@@ -1,79 +1,57 @@
-Project Title: Adventure Works Power BI Dashboard
+# Adventure Works Analytics Project
 
-Overview:
-The Adventure Works Power BI Dashboard was developed to analyze the company’s business performance using the Adventure Works dataset — a sample database representing a manufacturing and sales company. The project aimed to provide a comprehensive view of sales, regional, and product performance through three interactive dashboards, helping decision-makers identify trends, optimize strategy, and monitor key KPIs.
+<p align="center">
+  <img src="https://img.icons8.com/color/96/database.png" width="80" height="80" alt="Data Icon"/>
+</p>
 
-Project Objectives:
+## 📝 Project Overview
+Adventure Works is a fictional company dataset used for **analytics and business intelligence projects**.  
+This project focuses on **data cleaning, exploratory data analysis (EDA), and interactive dashboards** to generate actionable insights.  
 
-To visualize and analyze company-wide sales trends, regional performance, and product profitability.
+---
 
-To design three interactive dashboards offering clear insights into different business areas.
+## 🎯 Objectives
+- Analyze Adventure Works dataset to **understand sales trends, product performance, and regional patterns**  
+- Build **interactive dashboards with drillthrough features** for detailed insights  
+- Generate **business-focused KPIs** for informed decision-making  
 
-To apply data cleaning, transformation, and DAX measures for accurate, dynamic reporting.
+---
 
-To enhance business understanding through visual storytelling and intuitive design.
+## 🧰 Tools & Technologies
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sql" height="40" style="margin:0 8px;" title="SQL"/>
+  <img src="https://img.icons8.com/color/48/power-bi.png" height="40" style="margin:0 8px;" title="Power BI"/>
+  <img src="https://img.icons8.com/color/48/ms-excel.png" height="40" style="margin:0 8px;" title="Excel"/>
+</p>
 
-Data Preparation & Modeling:
+---
 
-Imported the Adventure Works dataset (CSV/SQL format) into Power BI.
+## 📊 Dashboards
 
-Performed data cleaning and transformation using Power Query — removed null values, standardized date formats, and merged tables for consistency.
+### 1️⃣ Sales Dashboard
+- Tracks **overall sales performance** over time  
+- Drillthrough allows **detailed sales by customer, product, and region**  
+- Highlights **top-selling products and seasonal trends**  
 
-Established relationships between fact and dimension tables (Sales, Product, Customer, Geography, and Date).
+### 2️⃣ Product Dashboard
+- Shows **product-wise performance** across categories  
+- Drillthrough to **product-level transactions and customer purchases**  
+- Identifies **high-performing products and underperformers**  
 
-Created calculated columns and DAX measures for KPIs like:
+### 3️⃣ Region Dashboard
+- Displays **regional sales and market share**  
+- Drillthrough enables **detailed regional and store-level analysis**  
+- Provides **visual insights for targeted marketing and expansion**  
 
-Total Sales = SUM(Sales[SalesAmount])
+---
 
-Profit Margin = (Total Profit / Total Sales) × 100
+## 🔍 Key Analyses Performed
+- Data Cleaning & Preprocessing: handled missing data, duplicates, and standardized formats  
+- Exploratory Data Analysis: trends, correlations, seasonality, and KPIs  
+- Interactive Visualizations: Power BI / Tableau dashboards with **drillthrough functionality**  
+- Business Insights: highlighted **opportunities for sales growth, product optimization, and regional expansion**  
 
-Year-over-Year Growth = ([Current Year Sales] – [Previous Year Sales]) / [Previous Year Sales]
+---
 
-Dashboard Design:
-1. Sales Dashboard 📊
 
-Showed overall revenue trends, sales by date, and top-selling categories.
-
-Used line charts, bar charts, and KPI cards to display metrics like Total Sales, Total Orders, and Profit.
-
-Added slicers for time, region, and category-based filtering.
-
-2. Regional Dashboard 🗺️
-
-Displayed sales distribution across countries and regions using map visuals.
-
-Highlighted top-performing regions and sales contribution by geography.
-
-Used heat maps and column charts for regional comparisons.
-
-3. Product Dashboard 📦
-
-Focused on product performance, profitability, and sales volume.
-
-Included matrix tables and donut charts for top 10 products and product category contribution.
-
-Helped identify products driving the most revenue and those with improvement potential.
-
-Insights & Outcomes:
-
-Identified top 5 revenue-generating regions and products contributing the most to total profit.
-
-Revealed seasonal sales patterns, helping forecast future trends.
-
-Showed declining product categories, enabling strategy adjustments.
-
-Improved understanding of geographical performance and customer purchasing behavior.
-
-Tools & Technologies Used:
-
-Power BI – Dashboard creation and visualization
-
-Power Query – Data cleaning and transformation
-
-DAX (Data Analysis Expressions) – KPI calculation and modeling
-
-Excel / SQL – Dataset preparation and import
-
-Project Outcome:
-
-The dashboard provided a single source of truth for analyzing business performance. By integrating sales, product, and regional insights into one interactive platform, it enabled faster decision-making and highlighted growth opportunities for the business.
+## 📂 Project Structure
